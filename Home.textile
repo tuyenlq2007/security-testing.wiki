@@ -1,0 +1,14 @@
+Security Testing Objective
+Search and correction of errors that may cause application to crash or allow hackers access its data! !The fewer errors in the software, the less are chances of successful attack. We find vulnerabilities
+in applications and help you remove them and defend against hacker attacks and user errors.
+
+In Search of Vulnerabilities!
+Insecure flaws in Application are found by either testing a working instance of application
+(Dynamic Analysis - The objective is to find security errors in a program while it is running) or searching for suspicious chunks of its program code (Static Analysis - looks at applications in non-runtime environment or Review code). The
+most precise results are produced by the balanced combination of both approaches (Hybrid or
+Interactive Analysis).!
+
+Security Testing Activities
+performs Security Vulnerability assessment and penetration Testing using various automation tools or manual testing where needed
+filters the “false positive” vulnerabilities based on own experience documentation and Static and dynamic analysis (secure code review)
+prepares and sends the Security Verification reports, containing detailed information on vulnerabilities found, their severity, possible risks, possible ways to fix them and fixing recommendations
